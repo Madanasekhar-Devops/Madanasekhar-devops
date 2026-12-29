@@ -14,10 +14,9 @@ I specialize in designing secure, scalable, and automated cloud architectures on
 
 ### 📌 Featured Cloud & DevOps Projects
 
-- **[AWS Secure 2-Tier VPC Architecture](https://github.com):** Production-grade VPC design with isolated Public/Private Subnets, NAT Gateway, Bastion Host, Security Group chaining, and SSH Tunneling.
-- **[AWS VPC & EC2 Automation with Terraform](https://github.com):** Infrastructure-as-Code (IaC) provisioning for repeatable AWS cloud environments.
-- **[Automated Nginx Deployment on AWS](https://github.com):** Shell-automated web server provisioning inside custom AWS networking.
-
+- **[AWS Secure 2-Tier VPC Architecture](https://github.com/Madanasekhar-Devops/aws-secure-vpc-bastion-architecture):** Production-grade VPC design with isolated Public/Private Subnets, NAT Gateway, Bastion Host, Security Group chaining, and SSH Tunneling.
+- **[AWS VPC & EC2 Automation with Terraform](https://github.com/Madanasekhar-Devops/aws-vpc-ec2-terraform):** Infrastructure-as-Code (IaC) provisioning for repeatable AWS cloud environments.
+- **[Automated Nginx Deployment on AWS](https://github.com/Madanasekhar-Devops/aws-vpc-ec2-nginx-deployment):** Shell-automated web server provisioning inside custom AWS networking.
 ---
 
 ### 📫 Let's Connect
