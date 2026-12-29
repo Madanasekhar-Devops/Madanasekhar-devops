@@ -8,14 +8,7 @@ I specialize in designing secure, scalable, and automated cloud architectures on
 
 ### 🛠️ Tech Stack & Tools
 
-![AWS](https://shields.io)
-![Terraform](https://shields.io)
-![Kubernetes](https://shields.io)
-![Docker](https://shields.io)
-![Linux](https://shields.io)
-![Bash](https://shields.io)
-![GitHub Actions](https://shields.io)
-![Nginx](https://shields.io)
+`AWS` • `Terraform` • `Kubernetes` • `Docker` • `Linux` • `Bash` • `GitHub Actions` • `Nginx` • `Git`
 
 ---
 
