@@ -18,7 +18,7 @@ I specialize in designing secure, scalable, and automated cloud architectures on
 - **[AWS VPC & EC2 Automation with Terraform](https://github.com/Madanasekhar-Devops/aws-vpc-ec2-terraform):** Infrastructure-as-Code (IaC) provisioning for repeatable AWS cloud environments.
 - **[Automated Nginx Deployment on AWS](https://github.com/Madanasekhar-Devops/aws-vpc-ec2-nginx-deployment):** Shell-automated web server provisioning inside custom AWS networking.
 ---
-
+-**[AWS VPC Peering & private Instance communication](https://github.com/Madanasekhar-Devops/aws-vpc-peering-private communication):**private network connectivity between isolated Amazon VPCs ('dev-ops' & 'Dev-private-VPC') with bastion Host SSH tunneling and security Group hardening. 
 ### 📫 Let's Connect
 - 🌍 **Location:** Hyderabad, India (Open to Global Remote Roles)
 - 💼 **Focus:** Cloud Infrastructure, IaC, CI/CD Pipelines & Container Orchestration
